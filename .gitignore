@@ -1,0 +1,16 @@
+### Build artifacts
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+code
+
+### Local env/tokens (never push but keep ignored)
+.env
+.acmoj_token
+
+### Other common build dirs
+build/
+out/
+bin/
+
